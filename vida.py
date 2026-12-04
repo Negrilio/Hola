@@ -23,7 +23,7 @@ try:
     generacion = 0
     while True:
         print("\033[H", end="")  # Reposiciona el cursor arriba sin limpiar toda la pantalla
-        salida = [f"Juego de la Vida de Conway | Generación: {generacion} | Presiona Ctrl+C para salir\n"]
+        salida = [f"Juego de la Vida de Conway por: Luis Emilio Hernandez Garcia | Generación: {generacion} | Presiona Ctrl+C para salir\n"]
         for r in range(FILAS):
             linea = "".join("█" if tablero[r][c] else " " for c in range(COLS))
             salida.append(linea)
